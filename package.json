@@ -1,0 +1,21 @@
+{
+  "name": "task-manager",
+  "version": "1.0.0",
+  "description": "A modern task management web application",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "install-playwright": "npx playwright install"
+  },
+  "keywords": ["task-manager", "todo", "productivity", "javascript", "html", "css"],
+  "author": "Task Manager App",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
